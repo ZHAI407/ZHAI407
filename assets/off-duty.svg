@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="599" height="76" viewBox="0 0 599 76" fill="none" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title desc">
+<title id="title">Off the clock</title><desc id="desc">I like reading, traveling, and baking.</desc>
+<style>
+@media(prefers-reduced-motion:no-preference){}
+</style>
+<g transform="translate(3 1)" >
+ <rect width="193" height="67" y="5" rx="33.5" fill="#d1b6ed" opacity=".7"/>
+ <rect width="193" height="67" y="2" rx="33.5" fill="#f0e7fc" stroke="#d1b6ed" stroke-width="2.25"/>
+ <g transform="translate(43 37) rotate(6) scale(.9)" ><path d="M-24-13H24V19Q11 16 0 22Q-11 17-24 19Z" fill="#8fbddf" stroke="#5b466d" stroke-width="2.6" /><path d="M-20-17Q-6-18 0-12Q7-18 20-17V14Q10 13 0 18Q-7 13-20 14Z" fill="#fffbf3" stroke="#5b466d" stroke-width="2.5" /><path d="M0-12V17" fill="none" stroke="#5b466d" stroke-width="2" /><path d="M-15-8L-5-6M-15-2L-5 0M-15 4L-9 5M6 4L15 2M10 9L15 8" fill="none" stroke="#beaaca" stroke-width="1.9" /><path d="M7-16L7-3L11-8L15-5L15-17Z" fill="#f8ad9d" stroke="#5b466d" stroke-width="1.8" /></g>
+ <text x="126" y="45" text-anchor="middle" font-family="ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', sans-serif" font-weight="600" font-size="25.5" fill="#544463">Reading</text></g><g transform="translate(218 1)" >
+ <rect width="174" height="67" y="5" rx="33.5" fill="#aeddbd" opacity=".7"/>
+ <rect width="174" height="67" y="2" rx="33.5" fill="#e4f8eb" stroke="#aeddbd" stroke-width="2.25"/>
+ <g transform="translate(42 36) rotate(2) scale(.92)" ><path d="M-23 0L22-19L12 17L-3 8L-11 15L-12 5Z" fill="#fffbf3" stroke="#5b466d" stroke-width="2.65" /><path d="M-12 5L22-19L-3 8L-11 15Z" fill="#a9e5d2" stroke="#5b466d" stroke-width="2.2" /><path d="M-3 8L13 16L18-6L11 10Z" fill="#c7e6f8" stroke="none" stroke-width="2.3" /><path d="M-4 8L11 17M-3 8L22-19L12 17" fill="none" stroke="#5b466d" stroke-width="2.3" /></g>
+ <text x="116.5" y="45" text-anchor="middle" font-family="ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', sans-serif" font-weight="600" font-size="25.5" fill="#544463">Travel</text></g><g transform="translate(414 1)" >
+ <rect width="182" height="67" y="5" rx="33.5" fill="#a9d9e7" opacity=".7"/>
+ <rect width="182" height="67" y="2" rx="33.5" fill="#e1f6fc" stroke="#a9d9e7" stroke-width="2.25"/>
+ <g transform="translate(41 39) rotate(-6) scale(.92)" ><path d="M-18 0H18L14 19Q11 22 0 22Q-12 22-14 19Z" fill="#cbb7ed" stroke="#5b466d" stroke-width="2.5" /><path d="M-8 7L-6 17M0 9V17M9 7L6 17" fill="none" stroke="#f6e3ff" stroke-width="2.6" /><path d="M-18 2Q-24-6-14-9Q-17-15-8-17Q-5-21 2-22Q12-21 11-14Q19-14 17-7Q24-3 18 3Q11 9 7 4Q0 11-6 5Q-13 10-18 2Z" fill="#fffbf3" stroke="#5b466d" stroke-width="2.6" /><path d="M-14-9Q-7-5 0-11M3-2Q10 1 17-7" fill="none" stroke="#ecbe9d" stroke-width="2" /><circle cx="0" cy="-20" r="6" fill="#f39ca5" stroke="#664262" stroke-width="2.3"/><path d="M1-24Q1-30 8-31" fill="none" stroke="#5b466d" stroke-width="2.2" /><circle cx="-2" cy="-21" r="1.8" fill="#ffffff" /><circle cx="-10" cy="0" r="1.6" fill="#f3ab6a" /><circle cx="6" cy="-12" r="1.6" fill="#99d7b7" /></g>
+ <text x="120.5" y="45" text-anchor="middle" font-family="ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', sans-serif" font-weight="600" font-size="25.5" fill="#544463">Baking</text></g>
+</svg>
