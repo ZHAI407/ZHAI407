@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="46"  role="img" fill="none" stroke-linecap="round" stroke-linejoin="round"><title>Off the Clock</title><style>@media (max-width:340px){svg svg{display:none}}@media (prefers-reduced-motion:no-preference){
+.sparkle{animation:twinkle 3.6s ease-in-out infinite}
+@keyframes twinkle{0%,64%,100%{transform:scale(1);opacity:1}17%{transform:scale(.5) rotate(-12deg);opacity:.52}37%{transform:scale(1.12) rotate(6deg);opacity:1}}
+}</style><defs>
+ <linearGradient id="bar"><stop stop-color="#e1efff"/><stop offset="1" stop-color="#f6faff"/></linearGradient>
+ <linearGradient id="brush"><stop stop-color="#76adda"/><stop offset="1" stop-color="#76adda" stop-opacity="0"/></linearGradient>
+ </defs><rect width="100%" height="46" rx="9" fill="url(#bar)"/>
+ <g transform="translate(24 23) rotate(-16)"><path d="M4-12A12.6 12.6 0 1 0 12 6Q-4 8 4-12Z" fill="#ffdc8b" stroke="#73547b" stroke-width="1.4"/><path d="M-3-7Q-9-3-7 3" stroke="#fff5dc" stroke-width="1.8"/></g><g transform="translate(32 17) scale(0.41)" ><g class="sparkle" style="animation-delay:0s"><path d="M0-15 Q1.5-2 12 0 Q2 2 0 15 Q-2 2-12 0Q-2-2 0-15Z" fill="#e6afee" stroke="none" stroke-width="2.1" /></g></g><g transform="translate(38 10) scale(0.22)" ><g class="sparkle" style="animation-delay:-2s"><path d="M0-15 Q1.5-2 12 0 Q2 2 0 15 Q-2 2-12 0Q-2-2 0-15Z" fill="#f0b850" stroke="none" stroke-width="2.1" /></g></g>
+ <text x="49" y="30.8" font-family="Georgia, 'Times New Roman', serif" font-size="21.5" font-weight="bold" fill="#375a81" textLength="137" lengthAdjust="spacingAndGlyphs">Off the Clock</text>
+ <path d="M48 39Q97 35 192 39Q103 38 48 41Z" fill="url(#brush)"/>
+ <svg x="100%" width="1" height="46" overflow="visible"><g transform="translate(-1 0)">
+ <path d="M-122 31L-92 20L-68 29L-33 12L-19 29" stroke="#76adda" stroke-width=".9" stroke-opacity=".51" stroke-dasharray="2 3.2"/>
+ <g transform="translate(-92 20) scale(0.28)" ><g class="sparkle" style="animation-delay:0s"><path d="M0-15 Q1.5-2 12 0 Q2 2 0 15 Q-2 2-12 0Q-2-2 0-15Z" fill="#76adda" stroke="none" stroke-width="2.1" /></g></g><g transform="translate(-33 12) scale(0.43)" ><g class="sparkle" style="animation-delay:1s"><path d="M0-15 Q1.5-2 12 0 Q2 2 0 15 Q-2 2-12 0Q-2-2 0-15Z" fill="#f1b856" stroke="none" stroke-width="2.1" /></g></g><g transform="translate(-68 29) scale(0.19)" ><g class="sparkle" style="animation-delay:0s"><path d="M0-15 Q1.5-2 12 0 Q2 2 0 15 Q-2 2-12 0Q-2-2 0-15Z" fill="#76adda" stroke="none" stroke-width="2.1" /></g></g>
+ <circle cx="-47" cy="33" r="1.2" fill="#76adda" /><circle cx="-19" cy="29" r="1.9" fill="#76adda" /><circle cx="-120" cy="31" r="1.3" fill="#76adda" />
+ </g></svg></svg>

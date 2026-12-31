@@ -1,50 +1,34 @@
-<p align="center">
-  <img src="./assets/hello.png" width="100%" alt="Hi (˶ᵔ ᵕ ᵔ˶) A laptop with a yellow star, a strawberry fraisier cake, pastel macarons, and a curious cat by a New York window.">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dusk.png">
+    <img src="./assets/day.png" width="100%" alt="Hi (˶ᵔ ᵕ ᵔ˶) A lavender laptop, a curious white cat and a strawberry cake by a New York window.">
+  </picture>
 </p>
 
-<p align="center">
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about-light.svg" width="100%" height="46" alt="About Me"></picture></p>
+
+<p>
   My name is Boran, and I’m a master’s student in biostatistics at Columbia University.<br>
   I studied economic statistics in Beijing and now focus on public health data science.
 </p>
 
-<p align="center">
+<p>
   I’m interested in Bayesian statistics, machine learning, and statistical computing.<br>
   Lately, I’ve been extending a Bayesian model and running simulations in R and Stan.
 </p>
 
-<p align="center">
-  <img src="./assets/skills.svg" width="350" alt="Programming and statistical computing with R, Python, C, Stan (RStan), and SQL (MySQL).">
-</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg"><img src="./assets/tools-light.svg" width="100%" height="46" alt="Skills &amp; Tools"></picture></p>
 
-<div align="center">
-  <details>
-    <summary>Skills &amp; tools</summary>
-    <p>
-      <em>Programming and databases</em><br>
-      R · Python · C · RStan · MySQL
-    </p>
-    <p>
-      <em>Statistical software</em><br>
-      SAS · SPSS · Stata · EViews
-    </p>
-    <p>
-      <em>Writing and reporting</em><br>
-      LaTeX · Microsoft Office
-    </p>
-  </details>
-</div>
+<p><picture><source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/label-0-stack-dark.svg"><source media="(max-width: 540px)" srcset="./assets/label-0-stack-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/label-0-dark.svg"><img src="./assets/label-0-light.svg" align="absmiddle" alt="Programming"></picture> R&nbsp;·&nbsp;Python&nbsp;·&nbsp;C&nbsp;·&nbsp;Stan&nbsp;(RStan)&nbsp;· SQL&nbsp;(MySQL)</p>
+
+<p><picture><source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/label-1-stack-dark.svg"><source media="(max-width: 540px)" srcset="./assets/label-1-stack-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/label-1-dark.svg"><img src="./assets/label-1-light.svg" align="absmiddle" alt="Statistical software"></picture> SAS&nbsp;·&nbsp;SPSS&nbsp;·&nbsp;Stata&nbsp;·&nbsp;EViews</p>
+
+<p><picture><source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/label-2-stack-dark.svg"><source media="(max-width: 540px)" srcset="./assets/label-2-stack-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/label-2-dark.svg"><img src="./assets/label-2-light.svg" align="absmiddle" alt="Writing &amp; reporting"></picture> LaTeX&nbsp;·&nbsp;Microsoft&nbsp;Office</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/life-dark.svg"><img src="./assets/life-light.svg" width="100%" height="46" alt="Off the Clock"></picture></p>
+
+<p><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/hobbies-small-dark.svg"><source media="(max-width: 620px)" srcset="./assets/hobbies-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hobbies-dark.svg"><img src="./assets/hobbies-light.svg" width="100%" alt="Reading, traveling and baking. A fluffy lamb at my desk with a laptop, books and a 4:07 clock."></picture></p>
 
 <p align="center">
-  <img src="./assets/off-duty.svg" width="337" alt="Off the clock, I like reading, traveling, and baking.">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/407-still.svg">
-    <img src="./assets/407.svg" width="378" alt="A fluffy lamb with a purple flower peeks over its paws beside my laptop, books, and a clock that reads 4:07.">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="mailto:bz2570@cumc.columbia.edu" title="Email me"><picture><source media="(max-width: 374px)" srcset="./assets/letter.svg"><source media="(max-width: 424px)" srcset="./assets/email-short.svg"><img src="./assets/email.svg" height="28" alt="Email me"></picture></a><img src="./assets/star-left.svg" height="28" alt=""><img src="https://github-view-counter.vercel.app/api?username=ZHAI407&amp;style=square&amp;layout=split&amp;icon=false&amp;iconSize=14&amp;label=Profile+views%20&amp;size=13&amp;labelColor=57436f&amp;color=306c60&amp;labelBgColor=eee6fb&amp;bgColor=d7f4e9&amp;abbreviated=true" height="28" alt="Profile views"><img src="./assets/star-right.svg" height="28" alt="">
+  <a href="mailto:bz2570@cumc.columbia.edu" title="Email me"><picture><source media="(max-width: 391px)" srcset="./assets/letter.svg"><source media="(max-width: 450px)" srcset="./assets/email-short.svg"><img src="./assets/email.svg" height="28" alt="Email me"></picture></a><img src="./assets/star-left.svg" height="28" alt=""><img src="https://github-view-counter.vercel.app/api?username=ZHAI407&amp;style=square&amp;layout=split&amp;icon=false&amp;iconSize=14&amp;label=Profile+views%20&amp;size=13&amp;labelColor=57436f&amp;color=306c60&amp;labelBgColor=eee6fb&amp;bgColor=d7f4e9&amp;abbreviated=true" height="28" alt="Profile views"><img src="./assets/star-right.svg" height="28" alt="">
 </p>
