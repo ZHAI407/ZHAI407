@@ -31,4 +31,5 @@
 
 <p align="center">
   <a href="mailto:bz2570@cumc.columbia.edu" title="Email me"><picture><source media="(max-width: 391px)" srcset="./assets/letter.svg"><source media="(max-width: 450px)" srcset="./assets/email-short.svg"><img src="./assets/email.svg" height="28" alt="Email me"></picture></a><img src="./assets/star-left.svg" height="28" alt=""><img src="https://github-view-counter.vercel.app/api?username=ZHAI407&amp;style=square&amp;layout=split&amp;icon=false&amp;iconSize=14&amp;label=Profile+views%20&amp;size=13&amp;labelColor=57436f&amp;color=306c60&amp;labelBgColor=eee6fb&amp;bgColor=d7f4e9&amp;abbreviated=true" height="28" alt="Profile views"><img src="./assets/star-right.svg" height="28" alt="">
+  <a href="https://zhai407.github.io/ZHAI407/" title="Personal homepage"><img src="./assets/homepage.svg" height="28" alt="Personal homepage"></a>
 </p>
